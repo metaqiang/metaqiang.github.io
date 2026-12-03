@@ -1,7 +1,6 @@
 import Image from 'next/image';
 import { ArrowUpRight, Building2, Github, GraduationCap, Linkedin, Mail, MapPin, type LucideIcon } from 'lucide-react';
 import { profile } from '@/data/profile';
-import { ResearchRobot } from './research-mascots';
 import { TravelMap } from './travel-map';
 import { PersonalInterests } from './personal-interests';
 
@@ -13,7 +12,6 @@ export function ProfileSidebar() {
   return (
     <aside className="profile-sidebar" aria-label="Profile and contact information">
       <div className="profile-card">
-        <div className="portrait-robot"><ResearchRobot /></div>
         <div className="portrait-wrap">
           <div className="sidebar-portrait">
             <Image src={profile.portrait.src} alt={profile.portrait.alt} width={1254} height={1254} priority />
@@ -42,7 +40,7 @@ export function ProfileSidebar() {
       </div>
       <div className="sidebar-note">
         <span>RESEARCH INTERESTS</span>
-        <p>AI agents and reinforcement learning, from learning algorithms to reliable deployment.</p>
+        <p>Reinforcement Learning, LLMs &amp; AI Agents.</p>
       </div>
       <PersonalInterests><TravelMap /></PersonalInterests>
     </aside>

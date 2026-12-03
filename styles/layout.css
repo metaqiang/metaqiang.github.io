@@ -1,7 +1,7 @@
 .topbar { position: sticky; top: 0; z-index: 50; border-bottom: 2px solid var(--ink); background: var(--paper); }
 .nav { width: min(calc(100% - 80px), var(--max-width)); min-height: 80px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 .brand { display: inline-flex; align-items: center; gap: 12px; font-size: 16px; font-weight: 700; letter-spacing: -.04em; white-space: nowrap; }
-.brand-mark { display: grid; place-items: center; width: 39px; height: 36px; border: 2px solid var(--ink); background: var(--yellow); box-shadow: 3px 3px 0 var(--ink); font-weight: 800; font-size: 19px; }
+.brand-mark { display: block; flex: 0 0 auto; width: 42px; height: 42px; }
 .nav-links { display: flex; align-items: center; gap: 23px; }
 .nav-links a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; font-size: 12px; font-weight: 600; }
 .nav-links a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }

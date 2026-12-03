@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/' },
   openGraph: {
     title: 'Yuanqiang Yu — Homepage',
-    description: 'Applied research scientist building agents that remember, reason, and improve.',
+    description: 'Applied research scientist building agents that reason, remember, and improve.',
     url: 'https://metaqiang.github.io',
     siteName: 'Yuanqiang Yu',
     type: 'profile',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Yuanqiang Yu — Homepage',
-    description: 'Applied research scientist building agents that remember, reason, and improve.',
+    description: 'Applied research scientist building agents that reason, remember, and improve.',
     images: ['/og.png'],
   },
 };

@@ -37,7 +37,7 @@
   html { scroll-padding-top: 125px; }
   .nav { width: calc(100% - 36px); min-height: 106px; flex-wrap: wrap; gap: 0; padding: 12px 0 4px; }
   .brand { font-size: 14px; gap: 10px; }
-  .brand-mark { width: 32px; height: 29px; font-size: 16px; }
+  .brand-mark { width: 36px; height: 36px; }
   .nav-links { justify-content: space-between; width: 100%; gap: 10px; padding-top: 4px; }
   .nav-links a { min-height: 40px; font-size: 11px; }
   .site { width: calc(100% - 36px); padding: 38px 0 48px; }
@@ -69,8 +69,6 @@
   .eyebrow { font-size: 9px; margin-bottom: 16px; }
   .about h2 { font-size: clamp(30px, 7.6vw, 48px); line-height: 1.18; margin-bottom: 19px; }
   .about-copy p { font-size: 13px; line-height: 1.85; }
-  .research-interests { gap: 6px; margin-top: 20px; }
-  .research-interests span { padding: 4px 7px; font-size: 9px; }
   .content-section { margin-bottom: 43px; }
   .section-header { gap: 10px; margin-bottom: 20px; }
   .section-header h2 { font-size: 27px; }
@@ -118,14 +116,12 @@
 }
 
 @media (max-width: 850px) {
-  .portrait-robot { width: 68px; right: -14px; top: -25px; }
   .honors-section .section-header h2 { font-size: 27px; }
   .paper-meta { gap: 7px; }
   .paper-topic { line-height: 1.6; }
 }
 @media (max-width: 680px) {
   .about-kicker { margin: 0 0 18px; }
-  .portrait-robot { width: 52px; right: -3px; top: -21px; }
   .honors-section .section-header { align-items: flex-start; }
   .honors-section .section-header h2 { font-size: 24px; }
   .honors-section .section-header::after { display: none; }

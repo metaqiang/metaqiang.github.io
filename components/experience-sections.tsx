@@ -20,7 +20,7 @@ export function ExperienceSection() {
               <span className="date-label"><time dateTime="2025-10">Oct 2025</time> — <span className="current-label">Present</span></span>
             </div>
             <p className="institution-role">Applied Research Scientist <span>· Hangzhou, China</span></p>
-            <p className="institution-description">Building LLM agent systems, with a focus on post-training, agent memory, and reliable long-horizon task execution.</p>
+            <p className="institution-description">Building LLM agent systems, with a focus on post-training, reliable long-horizon task execution, and agent memory.</p>
           </div>
         </article>
         <article className="institution-row">
@@ -33,7 +33,7 @@ export function ExperienceSection() {
               <span className="date-label"><time dateTime="2023-06">Jun 2023</time> — <time dateTime="2025-10">Oct 2025</time></span>
             </div>
             <p className="institution-role">Machine Learning Engineer <span>· Shenzhen, China</span></p>
-            <p className="institution-description">Contributed to <a href={siteLinks.mindSpore} target="_blank" rel="noreferrer">MindSpore</a>, <a href={siteLinks.mindRlhf} target="_blank" rel="noreferrer">MindRLHF</a>, and the MetaERP agent for invoice reconciliation and validation.</p>
+            <p className="institution-description">Contributed to <a href={siteLinks.mindSpore} target="_blank" rel="noreferrer">MindSpore</a>, an open-source deep learning framework, and <a href={siteLinks.mindRlhf} target="_blank" rel="noreferrer">MindRLHF</a>, a framework for LLM post-training that supports reinforcement learning from human feedback. Also worked on the MetaERP agent for invoice reconciliation and validation.</p>
           </div>
         </article>
       </div>
@@ -56,7 +56,18 @@ export function EducationSection() {
               <span className="date-label"><time dateTime="2020">2020</time> — <time dateTime="2023">2023</time></span>
             </div>
             <p className="institution-role">M.Sc. in Computer Science &amp; Technology</p>
-            <p className="institution-description">Advised by <a href={siteLinks.jianyeHaoScholar} target="_blank" rel="noreferrer">Prof. Jianye Hao</a>. Research in deep reinforcement learning, transfer learning, and multi-task reinforcement learning.</p>
+          </div>
+        </article>
+        <article className="institution-row">
+          <div className="institution-logo institution-logo-square">
+            <Image src="/institutions/tiangong-university-emblem.png" alt="Tiangong University emblem" width={96} height={96} />
+          </div>
+          <div className="institution-body">
+            <div className="institution-meta">
+              <h3>Tiangong University</h3>
+              <span className="date-label"><time dateTime="2016-09">2016</time> — <time dateTime="2020-06">2020</time></span>
+            </div>
+            <p className="institution-role">B.Eng. in Computer Science &amp; Technology</p>
           </div>
         </article>
       </div>
