@@ -38,7 +38,7 @@ npm run dev
 
 Open <http://localhost:3000>.
 
-The homepage separates publications, experience, education, and awards. Every paper has an original research figure with an enlarged view, an inline abstract from the published version, and an expandable citation with copy and download actions. Awards are grouped by International, National, and Provincial level. Personal interests and a small travel map sit below the profile. The NeoBrutalism layout adapts from a desktop sidebar to a compact mobile profile.
+The homepage separates publications, experience, education, and awards. Every paper has an original research figure with an enlarged view, an inline abstract from the published version, and an expandable citation with copy and download actions, along with topic filtering and full bibliography download. Awards are grouped by International, National, and Provincial level. Personal interests and a small travel map sit below the profile. The warm editorial layout adapts from a sticky desktop sidebar to a compact mobile profile.
 
 ## Quality checks
 

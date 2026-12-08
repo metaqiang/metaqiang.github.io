@@ -10,25 +10,43 @@ import '@/styles/responsive.css';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://metaqiang.github.io'),
-  title: 'Yuanqiang Yu — Homepage',
-  description: 'Applied research scientist working on LLM agents, reinforcement learning, memory systems, and skill routing.',
+  title: 'Yuanqiang Yu — Machine Learning Engineer',
+  description:
+    'Machine Learning Engineer at Alibaba Group working on LLM post-training, reinforcement learning, agent memory, and scalable agent systems.',
   applicationName: 'Yuanqiang Yu',
   authors: [{ name: 'Yuanqiang Yu', url: 'https://metaqiang.github.io' }],
   creator: 'Yuanqiang Yu',
-  keywords: ['Yuanqiang Yu', 'LLM Agents', 'Reinforcement Learning', 'Machine Learning', 'Alibaba', 'Tianjin University'],
+  keywords: [
+    'Yuanqiang Yu',
+    'LLM Agents',
+    'LLM Post-Training',
+    'Reinforcement Learning',
+    'Agent Memory',
+    'Alibaba Group',
+    'Tianjin University',
+  ],
   alternates: { canonical: '/' },
   openGraph: {
-    title: 'Yuanqiang Yu — Homepage',
-    description: 'Applied research scientist building agents that reason, remember, and improve.',
+    title: 'Yuanqiang Yu — Machine Learning Engineer',
+    description:
+      'Machine Learning Engineer working on LLM post-training, reinforcement learning, agent memory, and scalable agent systems.',
     url: 'https://metaqiang.github.io',
     siteName: 'Yuanqiang Yu',
     type: 'profile',
-    images: [{ url: '/og.png', width: 1200, height: 630, alt: 'Yuanqiang Yu — Applied Research Scientist' }],
+    images: [
+      {
+        url: '/og.png',
+        width: 1200,
+        height: 630,
+        alt: 'Yuanqiang Yu — Machine Learning Engineer',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Yuanqiang Yu — Homepage',
-    description: 'Applied research scientist building agents that reason, remember, and improve.',
+    title: 'Yuanqiang Yu — Machine Learning Engineer',
+    description:
+      'Machine Learning Engineer working on LLM post-training, reinforcement learning, agent memory, and scalable agent systems.',
     images: ['/og.png'],
   },
 };
