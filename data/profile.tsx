@@ -8,7 +8,7 @@ export const siteLinks = {
   googleScholar: 'https://scholar.google.com/citations?user=L5g90iQAAAAJ',
   huawei: 'https://www.huawei.com/en/',
   jianyeHaoScholar: 'https://scholar.google.com/citations?user=FCJVUYgAAAAJ',
-  linkedin: 'https://cn.linkedin.com/in/yuanqiang-yu-b22457297',
+  linkedin: 'https://www.linkedin.com/in/yuanqiang-yu/',
   mindRlhf: 'https://gitee.com/mindspore/mindrlhf',
   mindSpore: 'https://gitee.com/mindspore/mindspore',
 } as const;
