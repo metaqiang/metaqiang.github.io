@@ -16,10 +16,11 @@ export function ExperienceSection() {
         <article className="institution-row">
           <div className="institution-logo">
             <Image
+              className="logo-alibaba"
               src="/institutions/alibaba.png"
               alt="Alibaba Group logo"
-              width={160}
-              height={80}
+              width={2072}
+              height={266}
             />
           </div>
           <div className="institution-body">
@@ -47,7 +48,13 @@ export function ExperienceSection() {
         </article>
         <article className="institution-row">
           <div className="institution-logo">
-            <Image src="/institutions/huawei.png" alt="Huawei logo" width={160} height={80} />
+            <Image
+              className="logo-huawei"
+              src="/institutions/huawei.png"
+              alt="Huawei logo"
+              width={266}
+              height={60}
+            />
           </div>
           <div className="institution-body">
             <div className="institution-meta">

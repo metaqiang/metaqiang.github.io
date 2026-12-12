@@ -50,6 +50,6 @@
   --shadow-dialog: 0 24px 60px rgba(15, 18, 25, 0.24), 0 4px 16px rgba(15, 18, 25, 0.12);
 
   /* Layout */
-  --max-width: 1180px;
+  --max-width: 1120px;
   --header-height: 68px;
 }

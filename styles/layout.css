@@ -91,8 +91,8 @@
 
 .site-shell {
   display: grid;
-  grid-template-columns: 288px minmax(0, 1fr);
-  gap: 56px;
+  grid-template-columns: 272px minmax(0, 1fr);
+  gap: 48px;
   align-items: start;
 }
 

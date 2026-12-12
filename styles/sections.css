@@ -16,11 +16,11 @@
 
 .profile-card {
   position: relative;
+  z-index: 2;
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   background: var(--surface);
   box-shadow: var(--shadow-sm);
-  overflow: hidden;
   flex-shrink: 0;
 }
 
@@ -98,42 +98,21 @@
 
 .profile-links {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 8px;
 }
 
 .profile-links a {
+  position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  padding: 8px 10px;
-  min-height: 36px;
+  justify-content: center;
+  height: 38px;
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
   background: var(--surface);
   color: var(--ink-secondary);
-  font-size: 12.5px;
-  font-weight: 500;
   transition: color 0.16s ease, border-color 0.16s ease, background-color 0.16s ease, transform 0.16s ease;
-}
-
-.profile-links a svg:first-child {
-  color: var(--muted);
-  flex-shrink: 0;
-  transition: color 0.16s ease;
-}
-
-.profile-links a span {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.profile-link-arrow {
-  margin-left: auto;
-  opacity: 0.45;
-  flex-shrink: 0;
-  transition: opacity 0.16s ease, transform 0.16s ease;
 }
 
 .profile-links a:hover {
@@ -143,13 +122,32 @@
   transform: translateY(-1px);
 }
 
-.profile-links a:hover svg:first-child {
-  color: var(--accent);
-}
+@media (hover: hover) {
+  .profile-links a::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 50%;
+    transform: translate(-50%, -3px);
+    padding: 4px 8px;
+    border-radius: 5px;
+    background: var(--ink);
+    color: var(--surface);
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.2;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.14s ease, transform 0.14s ease;
+    z-index: 10;
+  }
 
-.profile-links a:hover .profile-link-arrow {
-  opacity: 0.9;
-  transform: translate(1px, -1px);
+  .profile-links a:hover::after,
+  .profile-links a:focus-visible::after {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
 }
 
 /* Sidebar Secondary Cards (Research Focus & Personal) */
@@ -363,40 +361,23 @@
 }
 
 /* =========================
-   About / Hero Introduction
+   About / Introduction
    ========================= */
-.about {
-  padding-top: 4px;
+.about-card {
+  padding: 28px 30px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-xs);
 }
 
-.about-kicker {
-  margin: 0 0 18px;
-}
-
-.eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font: 500 11.5px/1.2 var(--font-mono);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--accent);
-}
-
-.eyebrow-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--accent);
-}
-
-.about h2 {
+.about-tagline {
   font-family: var(--font-display);
-  font-size: clamp(32px, 3.6vw, 46px);
+  font-size: clamp(23px, 2.5vw, 31px);
   font-weight: 600;
-  line-height: 1.13;
-  letter-spacing: -0.032em;
-  margin: 0 0 24px;
+  line-height: 1.24;
+  letter-spacing: -0.028em;
+  margin: 0 0 20px;
   color: var(--ink);
   text-wrap: balance;
 }
@@ -406,13 +387,12 @@
 }
 
 .about-copy {
-  max-width: 72ch;
   color: var(--ink-secondary);
 }
 
 .about-copy p {
-  margin-bottom: 16px;
-  font-size: 15.5px;
+  margin-bottom: 15px;
+  font-size: 15px;
   line-height: 1.8;
   text-wrap: pretty;
 }
@@ -501,8 +481,8 @@
 .publication-card {
   padding: 24px;
   display: grid;
-  grid-template-columns: 220px minmax(0, 1fr);
-  gap: 26px;
+  grid-template-columns: 208px minmax(0, 1fr);
+  gap: 24px;
   align-items: start;
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
@@ -943,7 +923,7 @@
 
 .institution-row {
   display: grid;
-  grid-template-columns: 88px minmax(0, 1fr);
+  grid-template-columns: 96px minmax(0, 1fr);
   gap: 22px;
   padding: 22px 24px;
   border: 1px solid var(--border);
@@ -962,17 +942,26 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 88px;
-  height: 64px;
-  padding: 4px 6px;
+  width: 96px;
+  height: 60px;
+  padding: 0;
   background: transparent;
   align-self: center;
 }
 
 .institution-logo img {
   width: 100%;
-  max-height: 46px;
+  height: auto;
+  max-height: 44px;
   object-fit: contain;
+}
+
+.institution-logo img.logo-alibaba {
+  width: 94px;
+}
+
+.institution-logo img.logo-huawei {
+  width: 88px;
 }
 
 #education .institution-logo {

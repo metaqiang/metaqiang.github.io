@@ -11,10 +11,6 @@ const actionIcons: Record<string, LucideIcon> = {
   LinkedIn: Linkedin,
 };
 
-const shortActionLabels: Record<string, string> = {
-  'Google Scholar': 'Scholar',
-};
-
 const researchTopics = [
   'LLM Post-Training',
   'Reinforcement Learning',
@@ -62,18 +58,18 @@ export function ProfileSidebar() {
             {profile.actions.map((action) => {
               const Icon = actionIcons[action.label];
               const external = action.href.startsWith('http');
-              const displayLabel = shortActionLabels[action.label] ?? action.label;
               return (
                 <a
                   href={action.href}
                   key={action.label}
                   aria-label={action.label}
                   title={action.label}
+                  data-tooltip={action.label}
                   target={external ? '_blank' : undefined}
                   rel={external ? 'noreferrer' : undefined}
                 >
-                  <Icon size={15} aria-hidden="true" />
-                  <span>{displayLabel}</span>
+                  <Icon size={17} aria-hidden="true" />
+                  <span className="visually-hidden">{action.label}</span>
                 </a>
               );
             })}
